@@ -1,0 +1,79 @@
+{
+  "smiles": "",
+  "my_compounds": [],
+  "scaffold_entries": [],
+  "scaffold_header": {
+    "title": "SCAFFOLD 12",
+    "original_smiles": "",
+    "targetability": ""
+  },
+  "disease_category": "Viral",
+  "disease_results": [
+    {
+      "pmid": "43105327",
+      "title": "Rubicon as an emerging regulator in the interplay between mpox virus infection and autophagy.",
+      "pubdate": "2026",
+      "batch": 1
+    },
+    {
+      "pmid": "43105080",
+      "title": "RIG-I-MAVS-IFN-NOXA axis coordinates antiviral innate response and apoptosis during parahenipavirus infection.",
+      "pubdate": "2026",
+      "batch": 1
+    },
+    {
+      "pmid": "43104863",
+      "title": "Respiratory microbiota composition in bronchiolitis and its association with recurrent wheezing in infants.",
+      "pubdate": "2026",
+      "batch": 1
+    },
+    {
+      "pmid": "43104839",
+      "title": "Mental resilience, fear of COVID-19, and psychological distress: a cross-sectional study among chronic disease patients in a regional Greek catchment.",
+      "pubdate": "2026",
+      "batch": 1
+    },
+    {
+      "pmid": "43104834",
+      "title": "Exposure to cigarettes and e-cigarettes: changes in the expression of inflammatory and SARS-CoV-2 viral entry genes.",
+      "pubdate": "2026",
+      "batch": 1
+    },
+    {
+      "pmid": "43104774",
+      "title": "Impact of Diagnostic Modality on Influenza Vaccine Effectiveness Estimates: Results From the 2025/2026 Season in a Primary Care Setting.",
+      "pubdate": "2026",
+      "batch": 1
+    },
+    {
+      "pmid": "43104552",
+      "title": "TRAF3 degradation-mediated remodeling of IL-17 signaling promotes classical swine fever virus replication.",
+      "pubdate": "2026 Nov 28",
+      "batch": 1
+    },
+    {
+      "pmid": "43104506",
+      "title": "Contribution of community health care sites to covid-19 screening: pilot experiment through community health care sites in the Democratic Republic of Congo, 2023.",
+      "pubdate": "2026 Sep 7",
+      "batch": 1
+    }
+  ],
+  "disease_batch": 1,
+  "disease_seen": [
+    "43105080",
+    "43104506",
+    "43104834",
+    "43104839",
+    "43105327",
+    "43104774",
+    "43104552",
+    "43104863"
+  ],
+  "disease_offset": 8,
+  "disease_cat": "viral infection",
+  "disease_label": "Viral",
+  "disease_wrapped": false,
+  "disease_chain": "",
+  "inhibitor_smiles_input": "",
+  "show_swiss": true
+}

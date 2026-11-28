@@ -1,0 +1,14 @@
+{
+  "smiles": "",
+  "my_compounds": [],
+  "scaffold_entries": [],
+  "scaffold_header": {
+    "title": "SCAFFOLD 12",
+    "original_smiles": "",
+    "targetability": ""
+  },
+  "disease_category": "Viral",
+  "disease_chain": "",
+  "inhibitor_smiles_input": "",
+  "show_swiss": false
+}
